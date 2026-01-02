@@ -4,13 +4,13 @@ A simple audio distortion plugin built with JUCE that applies tanh waveshaping t
 
 ## Description
 
-Very Basic Distortion is a straightforward audio effect plugin that uses hyperbolic tangent (tanh) waveshaping to add harmonic distortion to your audio. The plugin features a single Drive control that adjusts the intensity of the distortion effect, from subtle warmth to aggressive saturation.
+Very Basic Distortion is an incredibly (I promise) simple audio effect plugin that uses hyperbolic tangent (tanh) waveshaping to add harmonic distortion to your audio. The plugin features a single Drive control that adjusts the intensity of the distortion effect, from subtle warmth to aggressive saturation.
 
 ## Features
 
 - Single Drive parameter (range: 1.0 - 10.0)
 - Tanh waveshaping algorithm for smooth, musical distortion
-- Simple and intuitive rotary knob interface
+- Simple rotary knob interface
 - Stereo processing
 - VST3 plugin format
 
@@ -47,3 +47,4 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
